@@ -8,9 +8,8 @@ window.ARTICLES = {
       "label": "感悟碎碎念"
     },
     {
-      "id": "wip-1",
-      "label": "施工中",
-      "disabled": true
+      "id": "tech",
+      "label": "技术探讨"
     },
     {
       "id": "wip-2",
