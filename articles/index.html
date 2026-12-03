@@ -79,12 +79,6 @@
     });
   }
 
-  function formatDate(iso) {
-    var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(iso || "");
-    if (!m) return "";
-    return "· " + Number(m[1]) + "/" + Number(m[2]) + "/" + Number(m[3]);
-  }
-
   var visible = articles.filter(function (item) {
     if (!item || !item.slug || !item.title) return false;
     return item.category === current;
@@ -100,13 +94,8 @@
   var list = '<ul class="article-list">';
   visible.forEach(function (item) {
     var href = encodeURI(item.slug) + ".html";
-    var date = formatDate(item.date);
-    var cat = labels[item.category] || "";
-    var meta = [date, cat].filter(Boolean).join("  ");
     list += '<li class="article-item">';
     list += '<h2><a href="' + href + '">' + escapeHtml(item.title) + "</a></h2>";
-    if (meta) list += '<p class="article-meta">' + escapeHtml(meta) + "</p>";
-    if (item.summary) list += '<p class="article-summary">' + escapeHtml(item.summary) + "</p>";
     list += "</li>";
   });
   list += "</ul>";
