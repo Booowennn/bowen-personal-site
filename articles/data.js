@@ -24,6 +24,13 @@ window.ARTICLES = {
   ],
   "articles": [
     {
+      "slug": "ai-bu-neng-rang-wo-lao-zao-xinpian",
+      "title": "AI也不能让我姥造芯片",
+      "date": "2026-12-17",
+      "category": "notes",
+      "summary": "AI是拉开工程师差距的有力工具，而不是缩短博士和本科差距的东西。"
+    },
+    {
       "slug": "you-sha-juehuo",
       "title": "有啥绝活",
       "date": "2026-12-03",
