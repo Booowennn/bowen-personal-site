@@ -24,6 +24,13 @@ window.ARTICLES = {
   ],
   "articles": [
     {
+      "slug": "ling-guang-yi-shan-de-jia-zhi",
+      "title": "灵光一闪的价值",
+      "date": "2026-12-24",
+      "category": "notes",
+      "summary": "AI时代，2026，灵感变得越来越贵，熟练和固定思维的工作终将被更好用的AI取代。"
+    },
+    {
       "slug": "ai-bu-neng-rang-wo-lao-zao-xinpian",
       "title": "AI也不能让我姥造芯片",
       "date": "2026-12-17",
